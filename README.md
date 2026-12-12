@@ -1,3 +1,3 @@
 # assessment BigDataCorp
 
-![Assessment](image.png)
+![Assessment](image.jpeg)
